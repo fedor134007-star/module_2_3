@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS labels
+(
+    id      BIGSERIAL PRIMARY KEY,
+    name    VARCHAR(100) NOT NULL,
+    post_id BIGINT       NOT NULL REFERENCES posts (id) ON DELETE CASCADE
+    );
